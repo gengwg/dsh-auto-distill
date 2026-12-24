@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-auto-distill
+      name: dsh-auto-distill
+      config:
+        autoSave: false
