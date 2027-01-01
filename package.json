@@ -1,6 +1,6 @@
 {
   "name": "dsh-auto-distill",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turns idle DeepSeek Harness sessions into quoted, reviewable memories and lessons, and can save them to Engram.",
   "type": "module",
   "exports": { ".": "./src/index.js" },
@@ -8,9 +8,9 @@
   "files": ["src", "opencode", "cordis.patch.yml"],
   "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
   "scripts": { "test": "node --test test/*.test.js" },
-  "engines": { "node": ">=24.22.3", "dsh": ">=0.3.0-rc.4 <0.4.0" },
+  "engines": { "node": ">=24.22.3", "dsh": ">=0.3.0-rc.4 <0.5.0" },
   "peerDependencies": {
-    "@deepseek-ai/dsh-llm": ">=0.3.0-rc.4 <0.4.0",
+    "@deepseek-ai/dsh-llm": "*",
     "@deepseek-ai/schemastery": "^3.20.1"
   },
   "devDependencies": {
